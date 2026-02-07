@@ -1,2 +1,36 @@
-# Amazone_Sales_Dataset1
-The Amazon_Sales_Dataset contains detailed records of product sales on Amazon, including product names, categories, prices, discounts, ratings, reviews, order dates, and revenue. It is useful for analyzing sales trends, customer behavior, pricing strategies, and overall e-commerce performance through data analysis and visualization.
+# Amazon Sales Dashboard
+
+Simple Streamlit dashboard that uses `pandas`, `numpy`, `seaborn`, and `matplotlib` to visualize `amazon_sales_dataset.csv`.
+
+Quick start
+
+1. Create a virtual environment (recommended):
+
+```bash
+python -m venv .venv
+```
+
+2. Activate the environment:
+
+Windows (PowerShell):
+
+```powershell
+.\.venv\Scripts\Activate.ps1
+```
+
+3. Install dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+4. Run the dashboard:
+
+```bash
+streamlit run app.py
+```
+
+Notes
+
+- Place `amazon_sales_dataset.csv` next to `app.py` (already present in the repo).
+- The app auto-detects numeric and categorical columns and provides distribution, count, scatter, and correlation visualizations.
